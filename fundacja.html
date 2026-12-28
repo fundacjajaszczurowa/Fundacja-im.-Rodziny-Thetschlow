@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="pl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Charakter i Statut | Fundacja im. Rodziny Thetschlów w Jaszczurowej</title>
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <meta name="description" content="Cele i zadania statutowe, organy (Zarząd i Rada Fundacji) oraz zasady gospodarki majątkowej Fundacji im. Rodziny Thetschlów w Jaszczurowej." />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: {
+              900: '#0F1F19',
+              800: '#172F26',
+              700: '#1E3A2F',
+              600: '#2A4E40',
+              100: '#E8EFEA',
+              50: '#F4F7F5',
+            },
+            gold: {
+              600: '#A98338',
+              500: '#C5A059',
+              400: '#D8B674',
+              100: '#F7F1E5',
+            },
+            parchment: '#FAF8F5',
+            ink: '#1D2120'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-parchment text-ink font-sans antialiased selection:bg-gold-500 selection:text-white">
+
+  <!-- TOP BAR -->
+  <div class="bg-forest-900 text-stone-300 text-xs py-2 px-4 border-b border-forest-800">
+    <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+      <div class="flex items-center space-x-6">
+        <span class="flex items-center gap-1.5"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-gold-400"></i> Jaszczurowa 1, 34-106 Mucharz</span>
+        <span class="hidden md:inline-flex items-center gap-1.5"><i data-lucide="landmark" class="w-3.5 h-3.5 text-gold-400"></i> Rejestr Zabytków: A-838/M</span>
+      </div>
+      <div class="flex items-center space-x-4">
+        <span>NIP: <strong>6783166061</strong></span>
+        <span class="text-forest-600">|</span>
+        <a href="tel:+48602576720" class="hover:text-gold-400 transition-colors flex items-center gap-1">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-gold-400"></i> +48 602 576 720
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav class="sticky top-0 z-40 bg-parchment/95 backdrop-blur-md border-b border-stone-200/80 transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+
+      <!-- Logo -->
+      <a href="index.html" class="flex items-center gap-3.5 shrink-0 group">
+        <img 
+          src="img/logo.png" 
+          alt="Fundacja Thetschlów - Jaszczurowa" 
+          class="h-11 sm:h-12 w-auto object-contain transition-transform group-hover:scale-105"
+        >
+        <div class="flex flex-col justify-center">
+          <span class="block font-serif text-lg sm:text-xl font-bold tracking-tight text-forest-900 leading-tight group-hover:text-forest-800 transition-colors">
+            Fundacja Thetschlów
+          </span>
+          <span class="block text-[10px] sm:text-xs uppercase tracking-widest text-gold-600 font-semibold">
+            Jaszczurowa
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Links -->
+      <div class="hidden xl:flex items-center gap-6 text-sm font-medium text-forest-800">
+        <a href="index.html#o-fundacji" class="hover:text-gold-600 transition-colors whitespace-nowrap">O Fundacji</a>
+        <a href="fundacja.html" class="text-gold-600 font-semibold whitespace-nowrap">Charakter Fundacji</a>
+        <a href="index.html#obiekty-i-park" class="hover:text-gold-600 transition-colors whitespace-nowrap">Dwór i Park</a>
+        <a href="index.html#galeria" class="hover:text-gold-600 transition-colors whitespace-nowrap">Galeria</a>
+        <a href="index.html#historia" class="hover:text-gold-600 transition-colors whitespace-nowrap">Historia</a>
+        <a href="index.html#kontakt" class="hover:text-gold-600 transition-colors whitespace-nowrap">Kontakt</a>
+      </div>
+
+      <!-- CTA -->
+      <div class="hidden md:flex items-center shrink-0">
+        <a href="index.html#darowizna" class="px-4 py-2 bg-forest-700 hover:bg-forest-800 text-white rounded-lg text-xs sm:text-sm font-semibold tracking-wide transition shadow-sm hover:shadow flex items-center gap-2 border border-gold-500/30 whitespace-nowrap">
+          <i data-lucide="heart" class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-gold-400"></i> Wesprzyj Rewitalizację
+        </a>
+      </div>
+
+      <!-- Przycisk Menu Mobilnego -->
+      <button id="mobile-menu-btn" class="xl:hidden p-2 text-forest-900 hover:text-gold-600" aria-label="Otwórz menu">
+        <i data-lucide="menu" class="w-7 h-7"></i>
+      </button>
+    </div>
+
+    <!-- Dropdown Mobilny -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-white border-b border-stone-200 px-6 py-5 space-y-4">
+      <a href="index.html" class="block font-medium text-forest-900 hover:text-gold-600">Strona główna</a>
+      <a href="fundacja.html" class="block font-semibold text-gold-600">Charakter Fundacji</a>
+      <a href="index.html#obiekty-i-park" class="block font-medium text-forest-900 hover:text-gold-600">Dwór, Oficyna i Park</a>
+      <a href="index.html#galeria" class="block font-medium text-forest-900 hover:text-gold-600">Galeria Zdjęć</a>
+      <a href="index.html#historia" class="block font-medium text-forest-900 hover:text-gold-600">Historia & Kalendarium</a>
+      <a href="index.html#kontakt" class="block font-medium text-forest-900 hover:text-gold-600">Kontakt</a>
+      <a href="index.html#darowizna" class="block md:hidden text-center py-2.5 bg-forest-700 text-white rounded-lg font-semibold">
+        Wesprzyj Rewitalizację
+      </a>
+    </div>
+  </nav>
+
+  <!-- NAGŁÓWEK PODSTRONY -->
+  <header class="bg-forest-900 text-white py-20 border-b border-forest-800 relative overflow-hidden">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <a href="index.html" class="inline-flex items-center gap-2 text-xs text-gold-400 hover:text-gold-300 font-semibold uppercase tracking-wider mb-6 transition">
+        <i data-lucide="arrow-left" class="w-4 h-4"></i> Powrót na stronę główną
+      </a>
+      <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-stone-100 leading-tight mb-4">
+        Charakter i Statut Fundacji
+      </h1>
+      <p class="text-stone-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+        Poznaj cele i zadania statutowe, strukturę organów zarządzających oraz zasady gospodarki finansowej Fundacji im. Rodziny Thetschlów.
+      </p>
+
+      <!-- Szybkie odnośniki do sekcji -->
+      <div class="flex flex-wrap gap-3 mt-8">
+        <a href="#cele-i-zadania" class="px-4 py-2 rounded-lg bg-forest-800 hover:bg-forest-700 border border-gold-500/30 text-xs font-semibold text-gold-400 transition flex items-center gap-2">
+          <i data-lucide="target" class="w-4 h-4"></i> Cele i zadania
+        </a>
+        <a href="#organy-fundacji" class="px-4 py-2 rounded-lg bg-forest-800 hover:bg-forest-700 border border-gold-500/30 text-xs font-semibold text-gold-400 transition flex items-center gap-2">
+          <i data-lucide="users" class="w-4 h-4"></i> Zarząd i Rada
+        </a>
+        <a href="#majatek-i-dochody" class="px-4 py-2 rounded-lg bg-forest-800 hover:bg-forest-700 border border-gold-500/30 text-xs font-semibold text-gold-400 transition flex items-center gap-2">
+          <i data-lucide="wallet" class="w-4 h-4"></i> Majątek i dochody
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- GŁÓWNA TREŚĆ -->
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-16">
+
+    <!-- SEKCJA 1: CELE I ZADANIA FUNDACJI -->
+    <section id="cele-i-zadania" class="scroll-mt-28 bg-white rounded-2xl border border-stone-200 p-8 sm:p-10 shadow-sm">
+      <div class="flex items-center gap-3 mb-6 pb-4 border-b border-stone-200">
+        <div class="w-11 h-11 rounded-xl bg-forest-700 text-gold-400 flex items-center justify-center shrink-0">
+          <i data-lucide="target" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <span class="text-xs uppercase tracking-widest text-gold-600 font-bold">Działalność statutowa</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest-900">Cele i zadania Fundacji</h2>
+        </div>
+      </div>
+
+      <div class="space-y-8 text-sm sm:text-base text-stone-700 leading-relaxed">
+        
+        <!-- Punkt 1 -->
+        <div>
+          <h3 class="font-serif text-xl font-bold text-forest-900 mb-3">1. Celem Fundacji jest:</h3>
+          <ul class="space-y-3 pl-1">
+            <li class="flex items-start gap-3">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 mt-1 shrink-0"></i>
+              <span>rewitalizacja, ochrona oraz zabezpieczenie Zespołu pałacowo-parkowego położonego we wsi Jaszczurowa, gmina Mucharz, powiat wadowicki, dla którego Sąd Rejonowy w Wadowicach, Wydział V Ksiąg Wieczystych prowadzi księgę wieczystą o nr <strong>KR1W/00084099/2</strong>, wpisanego na listę zabytków nieruchomych województwa małopolskiego pod nr <strong>A-838/M</strong> z dnia 16 lutego 2010 r.,</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 mt-1 shrink-0"></i>
+              <span>adaptacja całości lub części Zespołu pałacowo-parkowego na cele naukowe, kulturalne, oświatowe, związane z szeroko pojętą ochroną zdrowia i ochroną przyrody, w tym popularyzacją krajobrazu historycznego lub na potrzeby prowadzonej przez nią działalności gospodarczej,</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 mt-1 shrink-0"></i>
+              <span>prowadzenie działalności naukowej, wydawniczej, kulturalnej, oświatowej oraz związanej z ochroną przyrody i krajobrazu historycznego,</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 mt-1 shrink-0"></i>
+              <span>zwiększanie dostępu do kultury,</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 mt-1 shrink-0"></i>
+              <span>udzielenie pomocy finansowej każdoczesnym właścicielom Zespołu pałacowo-parkowego w ponoszeniu kosztów jego utrzymania i w pokrywaniu wydatków związanych z uiszczeniem przez nich opłat dotyczących Zespołu pałacowo-parkowego zgodnie z obowiązującymi przepisami prawa,</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600 mt-1 shrink-0"></i>
+              <span>sprawowanie zarządu nad Zespołem pałacowo-parkowym.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Punkt 2 -->
+        <div>
+          <h3 class="font-serif text-xl font-bold text-forest-900 mb-3">2. Fundacja realizuje swoje cele przez:</h3>
+          <ul class="space-y-3 pl-1">
+            <li class="flex items-start gap-3">
+              <i data-lucide="chevron-right" class="w-4 h-4 text-forest-700 mt-1 shrink-0"></i>
+              <span>odbudowę, rewitalizację i zabezpieczenie Zespołu pałacowo-parkowego,</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="chevron-right" class="w-4 h-4 text-forest-700 mt-1 shrink-0"></i>
+              <span>organizowanie oraz prowadzenie przedsięwzięć kulturalnych, społecznych, naukowych, edukacyjnych, sportowych, a także związanych z szeroko pojętą ochroną zdrowia lub ochroną przyrody,</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="chevron-right" class="w-4 h-4 text-forest-700 mt-1 shrink-0"></i>
+              <span>udostępnianie zabytkowych budynków i dzieł sztuki, w tym zbiorów rodziny Thetschlów,</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="chevron-right" class="w-4 h-4 text-forest-700 mt-1 shrink-0"></i>
+              <span>gromadzenie, archiwizację i publikację materiałów o znaczeniu historycznym związanych z Zespołem pałacowo-parkowym,</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="chevron-right" class="w-4 h-4 text-forest-700 mt-1 shrink-0"></i>
+              <span>wspieranie inicjatyw na rzecz ochrony dziedzictwa narodowego,</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="chevron-right" class="w-4 h-4 text-forest-700 mt-1 shrink-0"></i>
+              <span>realizację inicjatyw gospodarczych, z których dochód będzie przeznaczony na cele statutowe,</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="chevron-right" class="w-4 h-4 text-forest-700 mt-1 shrink-0"></i>
+              <span>refundację wydatków każdoczesnych właścicieli Zespołu pałacowo-parkowego w wysokości nie wyższej, niż poniesione przez nich koszty jego utrzymania oraz koszty związane z uiszczaniem stosownych opłat publiczno-prawnych.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Punkty 3 - 6 -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+          <div class="bg-parchment rounded-xl p-5 border border-stone-200 text-sm">
+            <strong class="text-forest-900 block mb-1">3. Wspieranie innych podmiotów</strong>
+            Dla osiągnięcia swych celów statutowych Fundacja może wspierać działalność innych osób prawnych, osób fizycznych oraz jednostek organizacyjnych nieposiadających osobowości prawnej, realizujących cele podobne z celami statutowymi Fundacji.
+          </div>
+          <div class="bg-parchment rounded-xl p-5 border border-stone-200 text-sm">
+            <strong class="text-forest-900 block mb-1">4. Zatrudnienie i powierzanie zadań</strong>
+            W zakresie niezbędnym dla realizacji celów statutowych, Fundacja może zatrudniać pracowników na podstawie umowy o pracę, jak również powierzać – w ramach innego stosunku prawnego – wykonywanie określonych zadań lub czynności.
+          </div>
+          <div class="bg-parchment rounded-xl p-5 border border-stone-200 text-sm">
+            <strong class="text-forest-900 block mb-1">5. Uprawnienia Fundatora</strong>
+            Fundator ma możliwość nieograniczonego w czasie przebywania na terenie Zespołu pałacowo-parkowego i korzystania z niego w sposób dający się pogodzić z działalnością Fundacji.
+          </div>
+          <div class="bg-parchment rounded-xl p-5 border border-stone-200 text-sm">
+            <strong class="text-forest-900 block mb-1">6. Działalność gospodarcza</strong>
+            Fundacja może prowadzić działalność gospodarczą służącą realizacji jej celów statutowych.
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SEKCJA 2: ZARZĄD I RADA FUNDACJI -->
+    <section id="organy-fundacji" class="scroll-mt-28 bg-white rounded-2xl border border-stone-200 p-8 sm:p-10 shadow-sm">
+      <div class="flex items-center gap-3 mb-6 pb-4 border-b border-stone-200">
+        <div class="w-11 h-11 rounded-xl bg-forest-700 text-gold-400 flex items-center justify-center shrink-0">
+          <i data-lucide="users" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <span class="text-xs uppercase tracking-widest text-gold-600 font-bold">Struktura organizacyjna</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest-900">Zarząd i Rada Fundacji</h2>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        
+        <!-- Zarząd -->
+        <div class="bg-parchment rounded-xl p-6 border border-stone-200 space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="font-serif text-2xl font-bold text-forest-900">Zarząd Fundacji</h3>
+            <span class="px-2.5 py-1 rounded-full bg-forest-100 text-forest-800 text-[11px] font-semibold">Organ wykonawczy</span>
+          </div>
+          <p class="text-sm text-stone-700 leading-relaxed">
+            Organami Fundacji są <strong>Rada Fundacji</strong> oraz <strong>Zarząd Fundacji</strong>. Możliwe jest łączenie funkcji członka Rady Fundacji i członka Zarządu Fundacji.
+          </p>
+          <div class="bg-white rounded-lg p-4 border border-gold-500/40 flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-forest-800 text-gold-400 flex items-center justify-center shrink-0">
+              <i data-lucide="user-check" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <div class="text-[11px] uppercase tracking-wider text-stone-500 font-semibold">Prezes jednoosobowego Zarządu</div>
+              <div class="font-serif text-lg font-bold text-forest-900">Maria Thetschel – Zgud</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rada Fundacji -->
+        <div class="bg-parchment rounded-xl p-6 border border-stone-200 space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="font-serif text-2xl font-bold text-forest-900">Rada Fundacji</h3>
+            <span class="px-2.5 py-1 rounded-full bg-gold-100 text-gold-600 text-[11px] font-semibold">Organ doradczy</span>
+          </div>
+          <ul class="space-y-3 text-sm text-stone-700 leading-relaxed">
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="shield" class="w-4 h-4 text-gold-600 mt-1 shrink-0"></i>
+              <span>Rada Fundacji jest organem opiniującym oraz doradczym w stosunku do działania Zarządu Fundacji.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="scroll-text" class="w-4 h-4 text-gold-600 mt-1 shrink-0"></i>
+              <span>Członkami Rady Fundacji mogą być wyłącznie zstępni <strong>Franciszka Thetschla</strong> (ur. dnia 06.07.1881 r. w Jaszczurowej) oraz <strong>Marii z Chlebusów Thetschlowej</strong> (ur. dnia 22.05.1892 r. w Rudzach) posiadający pełną zdolność do czynności prawnych.</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SEKCJA 3: MAJĄTEK I DOCHODY FUNDACJI -->
+    <section id="majatek-i-dochody" class="scroll-mt-28 bg-white rounded-2xl border border-stone-200 p-8 sm:p-10 shadow-sm">
+      <div class="flex items-center gap-3 mb-6 pb-4 border-b border-stone-200">
+        <div class="w-11 h-11 rounded-xl bg-forest-700 text-gold-400 flex items-center justify-center shrink-0">
+          <i data-lucide="wallet" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <span class="text-xs uppercase tracking-widest text-gold-600 font-bold">Finanse i majątek</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-forest-900">Majątek i dochody Fundacji</h2>
+        </div>
+      </div>
+
+      <div class="space-y-6 text-sm sm:text-base text-stone-700 leading-relaxed">
+        
+        <div class="bg-forest-50 border border-forest-100 rounded-xl p-5 flex flex-col sm:flex-row sm:items-center gap-4">
+          <div class="font-serif text-3xl font-bold text-forest-800 whitespace-nowrap">10.000,00 zł</div>
+          <p class="text-sm text-stone-700">
+            <strong>1.</strong> Majątek Fundacji stanowi jej fundusz założycielski w kwocie <strong>10.000,00 zł</strong> (słownie: dziesięć tysięcy złotych) oraz środki pieniężne, a także inne mienie nabyte przez Fundację w toku jej działania.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="font-serif text-xl font-bold text-forest-900 mb-3">2. Dochody Fundacji mogą pochodzić w szczególności z:</h3>
+          <ol class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-sm">
+            <li class="flex items-center gap-2.5 bg-parchment px-4 py-2.5 rounded-lg border border-stone-200">
+              <span class="font-bold text-gold-600">1.</span> darowizn, spadków, zapisów,
+            </li>
+            <li class="flex items-center gap-2.5 bg-parchment px-4 py-2.5 rounded-lg border border-stone-200">
+              <span class="font-bold text-gold-600">2.</span> dotacji i subwencji,
+            </li>
+            <li class="flex items-center gap-2.5 bg-parchment px-4 py-2.5 rounded-lg border border-stone-200">
+              <span class="font-bold text-gold-600">3.</span> funduszy publicznych oraz europejskich,
+            </li>
+            <li class="flex items-center gap-2.5 bg-parchment px-4 py-2.5 rounded-lg border border-stone-200">
+              <span class="font-bold text-gold-600">4.</span> zbiórek, aukcji, przetargów lub imprez publicznych,
+            </li>
+            <li class="flex items-center gap-2.5 bg-parchment px-4 py-2.5 rounded-lg border border-stone-200">
+              <span class="font-bold text-gold-600">5.</span> majątku i praw majątkowych nabytych przez Fundację,
+            </li>
+            <li class="flex items-center gap-2.5 bg-parchment px-4 py-2.5 rounded-lg border border-stone-200">
+              <span class="font-bold text-gold-600">6.</span> odsetek od lokat kapitałowych,
+            </li>
+            <li class="flex items-center gap-2.5 bg-parchment px-4 py-2.5 rounded-lg border border-stone-200">
+              <span class="font-bold text-gold-600">7.</span> działalności gospodarczej,
+            </li>
+            <li class="flex items-center gap-2.5 bg-parchment px-4 py-2.5 rounded-lg border border-stone-200">
+              <span class="font-bold text-gold-600">8.</span> dochodów z majątku nieruchomego i ruchomego.
+            </li>
+          </ol>
+        </div>
+
+        <div class="space-y-3 pt-2 text-sm">
+          <p><strong>3.</strong> Majątek i dochody Fundacji przeznaczone są na realizację jej celów statutowych oraz na pokrycie kosztów działalności Fundacji.</p>
+          <p><strong>4.</strong> Dochody pochodzące z subwencji, darowizn, spadków i zapisów mogą być użyte na realizację dowolnych celów statutowych Fundacji, o ile ofiarodawcy nie postanowili inaczej.</p>
+          <p><strong>5.</strong> W przypadku powołania Fundacji do dziedziczenia, Zarząd Fundacji składa oświadczenie o przyjęciu spadku z dobrodziejstwem inwentarza.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- DANE REJESTROWE -->
+    <div class="bg-forest-900 text-stone-200 rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 border border-gold-500/30">
+      <div>
+        <div class="text-xs uppercase tracking-wider text-gold-400 font-semibold mb-1">Dane rejestrowe</div>
+        <div class="font-serif text-xl font-bold text-white">Fundacja im. Rodziny Thetschlów</div>
+        <p class="text-xs text-stone-400 mt-1">
+          os. Kościuszkowskie 6/466, 31-858 Kraków • KRS: <strong>0000665066</strong> • NIP: <strong>6783166061</strong> • REGON: <strong>366639276</strong>
+        </p>
+      </div>
+      <a href="index.html#darowizna" class="px-5 py-2.5 bg-gold-500 hover:bg-gold-600 text-forest-900 rounded-lg text-xs font-bold transition whitespace-nowrap">
+        Wesprzyj działalność
+      </a>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-forest-900 text-stone-400 text-xs py-10 border-t border-forest-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <div>
+        <p>© 2007–2026 <strong>Fundacja im. Rodziny Thetschlów</strong>. Wszelkie prawa zastrzeżone.</p>
+        <p class="text-[11px] text-stone-500 mt-1">Administracja zespołu pałacowo-parkowego w Jaszczurowej.</p>
+      </div>
+      <div class="flex items-center space-x-6 text-stone-400">
+        <a href="index.html" class="hover:text-gold-400 transition">Strona główna</a>
+        <a href="fundacja.html" class="text-gold-400">Charakter Fundacji</a>
+        <a href="index.html#galeria" class="hover:text-gold-400 transition">Galeria</a>
+        <a href="index.html#historia" class="hover:text-gold-400 transition">Kalendarium</a>
+        <a href="index.html#kontakt" class="hover:text-gold-400 transition">Kontakt</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

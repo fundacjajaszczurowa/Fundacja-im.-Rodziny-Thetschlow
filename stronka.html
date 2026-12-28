@@ -1,0 +1,1307 @@
+<!DOCTYPE html>
+<html lang="pl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fundacja im. Rodziny Thetschlów w Jaszczurowej | Zespół Pałacowo-Parkowy</title>
+  <link rel="icon" type="image/png" href="img/logo.png">
+<meta name="description" content="Oficjalna strona Fundacji im. Rodziny Thetschlów. Ochrona, rewitalizacja i historia zabytkowego zespołu pałacowo-parkowego w Jaszczurowej nad Jeziorem Mucharskim." />
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: {
+              900: '#0F1F19',
+              800: '#172F26',
+              700: '#1E3A2F',
+              600: '#2A4E40',
+              100: '#E8EFEA',
+              50: '#F4F7F5',
+            },
+            gold: {
+              600: '#A98338',
+              500: '#C5A059',
+              400: '#D8B674',
+              100: '#F7F1E5',
+            },
+            parchment: '#FAF8F5',
+            ink: '#1D2120'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .bg-pattern {
+      background-color: #FAF8F5;
+      background-image: radial-gradient(#1E3A2F 0.5px, transparent 0.5px);
+      background-size: 24px 24px;
+      background-opacity: 0.05;
+    }
+  </style>
+</head>
+<body class="bg-parchment text-ink font-sans antialiased selection:bg-gold-500 selection:text-white">
+
+  <!-- TOP BAR -->
+  <div class="bg-forest-900 text-stone-300 text-xs py-2 px-4 border-b border-forest-800">
+    <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
+      <div class="flex items-center space-x-6">
+        <span class="flex items-center gap-1.5"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-gold-400"></i> Jaszczurowa 1, 34-106 Mucharz</span>
+        <span class="hidden md:inline-flex items-center gap-1.5"><i data-lucide="landmark" class="w-3.5 h-3.5 text-gold-400"></i> Rejestr Zabytków: woj. małopolskie</span>
+      </div>
+      <div class="flex items-center space-x-4">
+        <span>NIP: <strong>6783166061</strong></span>
+        <span class="text-forest-600">|</span>
+        <a href="tel:+48602576720" class="hover:text-gold-400 transition-colors flex items-center gap-1">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-gold-400"></i> +48 602 576 720
+        </a>
+      </div>
+    </div>
+  </div>
+
+ <!-- NAVIGATION -->
+  <nav class="sticky top-0 z-40 bg-parchment/95 backdrop-blur-md border-b border-stone-200/80 transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      
+     <!-- Logo (wersja bez koła i ograniczeń kształtu) -->
+<a href="#" class="flex items-center gap-3.5 shrink-0 group">
+  <img 
+    src="img/logo.png" 
+    alt="Fundacja Thetschlów - Jaszczurowa" 
+    class="h-11 sm:h-12 w-auto object-contain transition-transform group-hover:scale-105"
+  >
+  <div class="flex flex-col justify-center">
+    <span class="block font-serif text-lg sm:text-xl font-bold tracking-tight text-forest-900 leading-tight group-hover:text-forest-800 transition-colors">
+      Fundacja Thetschlów
+    </span>
+    <span class="block text-[10px] sm:text-xs uppercase tracking-widest text-gold-600 font-semibold">
+      Jaszczurowa
+    </span>
+  </div>
+</a>
+
+      <!-- Desktop Links (skaluje się płynnie i nie zawija) -->
+      <div class="hidden xl:flex items-center gap-6 text-sm font-medium text-forest-800">
+        <a href="#o-fundacji" class="hover:text-gold-600 transition-colors whitespace-nowrap">O Fundacji</a>
+        <a href="fundacja.html" class="hover:text-gold-600 transition-colors whitespace-nowrap">Charakter Fundacji</a>
+        <a href="#obiekty-i-park" class="hover:text-gold-600 transition-colors whitespace-nowrap">Dwór i Park</a>
+        <a href="#galeria" class="hover:text-gold-600 transition-colors whitespace-nowrap">Galeria</a>
+        <a href="#historia" class="hover:text-gold-600 transition-colors whitespace-nowrap">Historia</a>
+        <a href="#wspolpraca" class="hover:text-gold-600 transition-colors whitespace-nowrap">Współpraca</a>
+        <a href="#kontakt" class="hover:text-gold-600 transition-colors whitespace-nowrap">Kontakt</a>
+      </div>
+
+      <!-- Przycisk CTA z blokadą zwijania -->
+      <div class="hidden md:flex items-center shrink-0">
+        <a href="#darowizna" class="px-4 py-2 bg-forest-700 hover:bg-forest-800 text-white rounded-lg text-xs sm:text-sm font-semibold tracking-wide transition shadow-sm hover:shadow flex items-center gap-2 border border-gold-500/30 whitespace-nowrap">
+          <i data-lucide="heart" class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-gold-400"></i> Wesprzyj Rewitalizację
+        </a>
+      </div>
+
+      <!-- Przycisk Menu Mobilnego -->
+      <button id="mobile-menu-btn" class="xl:hidden p-2 text-forest-900 hover:text-gold-600" aria-label="Otwórz menu">
+        <i data-lucide="menu" class="w-7 h-7"></i>
+      </button>
+    </div>
+
+    <!-- Dropdown Mobilny -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-white border-b border-stone-200 px-6 py-5 space-y-4">
+      <a href="#o-fundacji" class="block font-medium text-forest-900 hover:text-gold-600">O Fundacji</a>
+      <a href="fundacja.html" class="block font-medium text-forest-900 hover:text-gold-600">Charakter Fundacji</a>
+      <a href="#obiekty-i-park" class="block font-medium text-forest-900 hover:text-gold-600">Dwór, Oficyna i Park</a>
+      <a href="#galeria" class="block font-medium text-forest-900 hover:text-gold-600">Galeria Zdjęć</a>
+      <a href="#historia" class="block font-medium text-forest-900 hover:text-gold-600">Historia & Kalendarium</a>
+      <a href="#wspolpraca" class="block font-medium text-forest-900 hover:text-gold-600">Współpraca</a>
+      <a href="#kontakt" class="block font-medium text-forest-900 hover:text-gold-600">Kontakt</a>
+      <a href="#darowizna" class="block md:hidden text-center py-2.5 bg-forest-700 text-white rounded-lg font-semibold">
+        Wesprzyj Rewitalizację
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <header class="relative min-h-[85vh] flex items-center bg-forest-900 text-white overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img src="https://images.unsplash.com/photo-1544971587-b842c27f8e14?auto=format&fit=crop&w=2000&q=80" alt="Zabytkowy pałac w zieleni" class="w-full h-full object-cover object-center opacity-30 mix-blend-overlay">
+      <div class="absolute inset-0 bg-gradient-to-r from-forest-900 via-forest-900/90 to-forest-900/60"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-800/80 border border-gold-500/40 text-gold-400 text-xs font-semibold uppercase tracking-wider mb-6">
+          <i data-lucide="shield-check" class="w-3.5 h-3.5"></i> Dziedzictwo ocalone przed zalaniem
+        </div>
+        <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-stone-100 leading-tight mb-6">
+          Przywracamy blask zabytkowej willi i parkowi w Jaszczurowej
+        </h1>
+        <p class="text-lg sm:text-xl text-stone-300 font-light leading-relaxed mb-10 max-w-2xl">
+          Niezwykły XIX-wieczny zespół pałacowo-parkowy w typie willi włoskiej, malowniczo położony nad wodami Jeziora Mucharskiego. Poznaj historię majątku rodziny Thetschlów i weź udział w jego odrodzeniu.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#obiekty-i-park" class="px-7 py-4 bg-gold-500 hover:bg-gold-600 text-forest-900 font-bold rounded-lg text-center transition shadow-lg flex items-center justify-center gap-2">
+            Poznaj zabytkowe obiekty <i data-lucide="arrow-down" class="w-4 h-4"></i>
+          </a>
+          <a href="#historia" class="px-7 py-4 bg-forest-800/80 hover:bg-forest-700 border border-stone-400/30 text-white font-medium rounded-lg text-center transition flex items-center justify-center gap-2">
+            Kalendarium majątku <i data-lucide="history" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- METRIC STATS -->
+  <section class="border-b border-stone-200 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 divide-y sm:divide-y-0 sm:divide-x divide-stone-200">
+        <div class="pt-4 sm:pt-0 sm:px-4 text-center">
+          <div class="font-serif text-3xl sm:text-4xl font-bold text-forest-800">XIV w.</div>
+          <div class="text-xs sm:text-sm text-stone-500 uppercase tracking-wider mt-1 font-medium">Początki wsi Jaszczurowa</div>
+        </div>
+        <div class="pt-4 sm:pt-0 sm:px-4 text-center">
+          <div class="font-serif text-3xl sm:text-4xl font-bold text-forest-800">ok. 1880</div>
+          <div class="text-xs sm:text-sm text-stone-500 uppercase tracking-wider mt-1 font-medium">Nabycie przez Thetschlów</div>
+        </div>
+        <div class="pt-4 sm:pt-0 sm:px-4 text-center">
+          <div class="font-serif text-3xl sm:text-4xl font-bold text-forest-800">2011 r.</div>
+          <div class="text-xs sm:text-sm text-stone-500 uppercase tracking-wider mt-1 font-medium">Wpis do Rejestru Zabytków</div>
+        </div>
+        <div class="pt-4 sm:pt-0 sm:px-4 text-center">
+          <div class="font-serif text-3xl sm:text-4xl font-bold text-forest-800">&gt; 300 lat</div>
+          <div class="text-xs sm:text-sm text-stone-500 uppercase tracking-wider mt-1 font-medium">Pomnikowy Dąb Szypułkowy</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- O FUNDACJI -->
+  <section id="o-fundacji" class="py-20 bg-parchment">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-6 space-y-6">
+          <div class="inline-flex items-center gap-2 text-gold-600 font-semibold tracking-wider uppercase text-xs">
+            <i data-lucide="book-open" class="w-4 h-4"></i> O Fundacji
+          </div>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest-900 leading-tight">
+            Misja spadkobierców: zachować pamięć i przywrócić życie zabytkowi
+          </h2>
+          <p class="text-stone-700 leading-relaxed">
+            <strong>Fundacja im. Rodziny Thetschlów</strong> została założona przez prawowitych spadkobierców Franciszka i Marii Thetschlów, którym po latach starań, w grudniu 2007 roku, państwo zwróciło ocalałe pozostałości zespołu pałacowo-parkowego.
+          </p>
+          <p class="text-stone-700 leading-relaxed">
+            Naczelnym celem naszej organizacji jest bieżąca administracja, zabezpieczenie przed niszczeniem, renowacja konserwatorska oraz kulturalne i społeczne zagospodarowanie tego wyjątkowego miejsca.
+          </p>
+          
+          <div class="space-y-3 pt-2">
+            <div class="flex items-start gap-3">
+              <div class="w-5 h-5 rounded-full bg-forest-100 text-forest-700 flex items-center justify-center mt-1 shrink-0"><i data-lucide="check" class="w-3.5 h-3.5"></i></div>
+              <p class="text-sm text-stone-700"><strong>Rewitalizacja konserwatorska:</strong> Stopniowe zabezpieczanie i odtwarzanie detali architektonicznych dworu oraz oficyny.</p>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-5 h-5 rounded-full bg-forest-100 text-forest-700 flex items-center justify-center mt-1 shrink-0"><i data-lucide="check" class="w-3.5 h-3.5"></i></div>
+              <p class="text-sm text-stone-700"><strong>Pielęgnacja parku:</strong> Ochrona wiekowego drzewostanu, w tym pomników przyrody i rzadkich gatunków botanicznych.</p>
+            </div>
+            <div class="flex items-start gap-3">
+              <div class="w-5 h-5 rounded-full bg-forest-100 text-forest-700 flex items-center justify-center mt-1 shrink-0"><i data-lucide="check" class="w-3.5 h-3.5"></i></div>
+              <p class="text-sm text-stone-700"><strong>Archiwum i pamięć:</strong> Ocalenie historii Jaszczurowej i dawnej doliny rzeki Skawy, zmienionej bezpowrotnie przez zalew.</p>
+            </div>
+          </div>
+          <div class="pt-4">
+            <a href="fundacja.html" class="inline-flex items-center gap-2 px-5 py-2.5 bg-forest-700 hover:bg-forest-800 text-white rounded-lg text-sm font-semibold transition shadow-sm">
+              Poznaj cele, zarząd i statut fundacji <i data-lucide="arrow-right" class="w-4 h-4 text-gold-400"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="relative">
+            <div class="rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
+              <img src="img/front.jpg" alt="Pałac i natura" class="w-full h-[440px] object-cover">
+            </div>
+            <div class="absolute -bottom-6 -left-6 bg-forest-800 text-white p-6 rounded-xl shadow-xl max-w-xs border border-gold-500/30 hidden sm:block">
+              <p class="font-serif italic text-gold-400 text-base leading-snug">
+                „Majątek ten był świadkiem wieków historii, wojen i wielkich przemian krajobrazu. Dziś piszemy jego nowy rozdział.”
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SEKCJA: OBIEKTY I PARK -->
+  <section id="obiekty-i-park" class="py-24 bg-white border-y border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-gold-600 font-semibold tracking-wider uppercase text-xs">Dziedzictwo Architektoniczne i Przyrodnicze</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-forest-900 mt-2">
+          Dwór, Oficyna i Park Krajobrazowy
+        </h2>
+        <div class="w-20 h-1 bg-gold-500 mx-auto mt-4 rounded-full"></div>
+        <p class="text-stone-600 mt-4 text-base sm:text-lg">
+          Szczegółowy opis substancji zabytkowej zespołu w Jaszczurowej, sporządzony w oparciu o badania terenowe i ewidencję zabytków.
+        </p>
+      </div>
+
+      <!-- 3 Karty: Dwór, Oficyna, Park -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        
+        <!-- DWÓR -->
+        <div class="bg-parchment rounded-2xl p-8 border border-stone-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-forest-700 text-gold-400 flex items-center justify-center mb-6">
+              <i data-lucide="home" class="w-6 h-6"></i>
+            </div>
+            <span class="text-xs uppercase tracking-widest text-gold-600 font-bold">Willa Włoska</span>
+            <h3 class="font-serif text-2xl font-bold text-forest-900 mt-1 mb-4">Dwór (Pałac)</h3>
+            <p class="text-stone-700 text-sm leading-relaxed mb-4">
+              Zbudowany na planie wieloboku, murowany z cegły i tynkowany. Bryłę wieńczy dach mansardowy z lukarnami oraz charakterystyczny <strong>kopulasty dach nad wieżą</strong>.
+            </p>
+            <ul class="space-y-2 text-xs text-stone-600 mb-6 divide-y divide-stone-200">
+              <li class="pt-2"><strong>Ganek i taras:</strong> Od podjazdu ganek z przeszklonym tarasem na piętrze.</li>
+              <li class="pt-2"><strong>Szczyt neobarokowy:</strong> Oprofilowany szczyt z <em>oeil-de-boeuf</em> (okiem wołu) i girlandami – pieczołowicie odnowiony w 2020 r.</li>
+              <li class="pt-2"><strong>Detale wnętrz:</strong> Zachowana metalowa balustrada schodów, zabytkowa stolarka okienna i drzwiowa, drewniana klatka na poddasze oraz fragmenty oryginalnego secesyjnego witraża.</li>
+            </ul>
+          </div>
+          <div class="pt-4 border-t border-stone-200/80 text-xs text-forest-800 font-semibold flex items-center gap-1.5">
+            <i data-lucide="sparkles" class="w-4 h-4 text-gold-500"></i> Odnowiony detal szczytu w 2020 r.
+          </div>
+        </div>
+
+        <!-- OFICYNA -->
+        <div class="bg-parchment rounded-2xl p-8 border border-stone-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-forest-700 text-gold-400 flex items-center justify-center mb-6">
+              <i data-lucide="building-2" class="w-6 h-6"></i>
+            </div>
+            <span class="text-xs uppercase tracking-widest text-gold-600 font-bold">Klasycyzm &amp; Dawny Pensjonat</span>
+            <h3 class="font-serif text-2xl font-bold text-forest-900 mt-1 mb-4">Zabytkowa Oficyna</h3>
+            <p class="text-stone-700 text-sm leading-relaxed mb-4">
+              Budynek szerokofrontowy wzniesiony na planie wydłużonego prostokąta, murowany z cegły oraz kamienia, nakryty malowniczymi dachami wielospadowymi.
+            </p>
+            <ul class="space-y-2 text-xs text-stone-600 mb-6 divide-y divide-stone-200">
+              <li class="pt-2"><strong>Tympanon:</strong> Bryła zwieńczona trójkątnym szczytem z klasycznym oculusem w polu tympanonu.</li>
+              <li class="pt-2"><strong>Ryzality i loggie:</strong> W ryzalitach usytuowano klatki schodowe, klimatyczne podcienia i loggie z ozdobnymi tralkowymi balustradami.</li>
+              <li class="pt-2"><strong>Funkcja przedwojenna:</strong> W okresie międzywojennym w przebudowanej oficynie funkcjonował renomowany pensjonat letniskowy.</li>
+            </ul>
+          </div>
+          <div class="pt-4 border-t border-stone-200/80 text-xs text-forest-800 font-semibold flex items-center gap-1.5">
+            <i data-lucide="layers" class="w-4 h-4 text-gold-500"></i> Kamienno-ceglana konstrukcja
+          </div>
+        </div>
+
+        <!-- PARK ANGIELSKI -->
+        <div class="bg-parchment rounded-2xl p-8 border border-stone-200 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-forest-700 text-gold-400 flex items-center justify-center mb-6">
+              <i data-lucide="trees" class="w-6 h-6"></i>
+            </div>
+            <span class="text-xs uppercase tracking-widest text-gold-600 font-bold">Styl Krajobrazowy • XIX w.</span>
+            <h3 class="font-serif text-2xl font-bold text-forest-900 mt-1 mb-4">Park Romantyczny</h3>
+            <p class="text-stone-700 text-sm leading-relaxed mb-4">
+              Założony na początku XIX wieku park typu angielskiego, harmonijnie wkomponowany w naturalne wzniesienie i ukształtowanie terenu doliny Skawy.
+            </p>
+            <ul class="space-y-2 text-xs text-stone-600 mb-6 divide-y divide-stone-200">
+              <li class="pt-2"><strong>Bogaty drzewostan:</strong> Przed wojną obejmował drzewa w wieku 50–300 lat (25 gatunków liściastych i 10 iglastych, m.in. dęby, wiązy górskie, jawory, daglezje, cyprysy).</li>
+              <li class="pt-2"><strong>Dawna infrastruktura:</strong> W parku działała kręgielnia, altana rekreacyjna, kort tenisowy, alejki spacerowe oraz oranżeria ze szklarniami od północy.</li>
+              <li class="pt-2"><strong>Pomniki przyrody:</strong> Ponad 300-letni pomnikowy dąb przy wschodnim wjeździe oraz olbrzymi jesion o obwodzie aż 6,4 m.</li>
+            </ul>
+          </div>
+          <div class="pt-4 border-t border-stone-200/80 text-xs text-forest-800 font-semibold flex items-center gap-1.5">
+            <i data-lucide="award" class="w-4 h-4 text-gold-500"></i> Jesion 6,4 m obwodu &amp; Dąb &gt; 300 lat
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- GALERIA - FOLDERY / ALBUMY -->
+<section id="galeria" class="py-24 bg-forest-900 text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    
+    <!-- Nagłówek sekcji -->
+    <div class="max-w-2xl mb-12">
+      <span class="text-gold-400 font-semibold tracking-wider uppercase text-xs">Archiwum wizualne</span>
+      <h2 class="font-serif text-3xl sm:text-5xl font-bold text-stone-100 mt-2">
+        Jaszczurowa okiem aparatu
+      </h2>
+      <p class="text-stone-400 mt-3 text-sm sm:text-base">
+        Poniżej znajdują się foldery zawierające dwór w rozmaitych wydaniach.
+      </p>
+    </div>
+
+    <!-- Siatka 6 folderów (3 kolumny na dużych ekranach, 2 na tabletach, 1 na telefonach) -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+      
+      <!-- FOLDER 1 -->
+      <div onclick="openAlbum('folder1')" class="group cursor-pointer bg-forest-800 rounded-2xl overflow-hidden border border-forest-700/80 hover:border-gold-500/60 shadow-lg hover:shadow-2xl transition duration-300 flex flex-col">
+        <div class="relative aspect-[16/10] overflow-hidden">
+          <img src="img/folder1/okladka.jpg" alt="Okładka Folder 1" class="w-full h-full object-cover transition duration-500 group-hover:scale-105 opacity-90 group-hover:opacity-100">
+          <div class="absolute inset-0 bg-gradient-to-t from-forest-950/80 via-transparent to-transparent"></div>
+          <div class="absolute top-4 right-4 bg-forest-900/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-semibold text-gold-400 border border-gold-500/30 flex items-center gap-1.5">
+            <i data-lucide="images" class="w-3.5 h-3.5"></i> <span id="count-folder1">0 zdjęć</span>
+          </div>
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2 text-gold-400 text-xs uppercase font-semibold mb-2">
+              <i data-lucide="folder" class="w-4 h-4"></i> Folder 1
+            </div>
+            <h3 class="font-serif text-xl font-bold text-stone-100 group-hover:text-gold-400 transition">Lata 2010-2012</h3>
+            <p class="text-xs text-stone-400 mt-2 leading-relaxed">
+              Album z lat 2010-2012.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-forest-700/60 flex items-center justify-between text-xs text-gold-400 font-semibold">
+            <span>Otwórz folder</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- FOLDER 2 -->
+      <div onclick="openAlbum('folder2')" class="group cursor-pointer bg-forest-800 rounded-2xl overflow-hidden border border-forest-700/80 hover:border-gold-500/60 shadow-lg hover:shadow-2xl transition duration-300 flex flex-col">
+        <div class="relative aspect-[16/10] overflow-hidden">
+          <img src="img/folder2/okladka.jpg" alt="Okładka Folder 2" class="w-full h-full object-cover transition duration-500 group-hover:scale-105 opacity-90 group-hover:opacity-100">
+          <div class="absolute inset-0 bg-gradient-to-t from-forest-950/80 via-transparent to-transparent"></div>
+          <div class="absolute top-4 right-4 bg-forest-900/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-semibold text-gold-400 border border-gold-500/30 flex items-center gap-1.5">
+            <i data-lucide="images" class="w-3.5 h-3.5"></i> <span id="count-folder2">0 zdjęć</span>
+          </div>
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2 text-gold-400 text-xs uppercase font-semibold mb-2">
+              <i data-lucide="folder" class="w-4 h-4"></i> Folder 2
+            </div>
+            <h3 class="font-serif text-xl font-bold text-stone-100 group-hover:text-gold-400 transition">Nazwa folderu 2</h3>
+            <p class="text-xs text-stone-400 mt-2 leading-relaxed">
+              Krótki opis zawartości folderu 2.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-forest-700/60 flex items-center justify-between text-xs text-gold-400 font-semibold">
+            <span>Otwórz folder</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- FOLDER 3 -->
+      <div onclick="openAlbum('folder3')" class="group cursor-pointer bg-forest-800 rounded-2xl overflow-hidden border border-forest-700/80 hover:border-gold-500/60 shadow-lg hover:shadow-2xl transition duration-300 flex flex-col">
+        <div class="relative aspect-[16/10] overflow-hidden">
+          <img src="img/folder3/okladka.jpg" alt="Okładka Folder 3" class="w-full h-full object-cover transition duration-500 group-hover:scale-105 opacity-90 group-hover:opacity-100">
+          <div class="absolute inset-0 bg-gradient-to-t from-forest-950/80 via-transparent to-transparent"></div>
+          <div class="absolute top-4 right-4 bg-forest-900/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-semibold text-gold-400 border border-gold-500/30 flex items-center gap-1.5">
+            <i data-lucide="images" class="w-3.5 h-3.5"></i> <span id="count-folder3">0 zdjęć</span>
+          </div>
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2 text-gold-400 text-xs uppercase font-semibold mb-2">
+              <i data-lucide="folder" class="w-4 h-4"></i> Folder 3
+            </div>
+            <h3 class="font-serif text-xl font-bold text-stone-100 group-hover:text-gold-400 transition">Nazwa folderu 3</h3>
+            <p class="text-xs text-stone-400 mt-2 leading-relaxed">
+              Krótki opis zawartości folderu 3.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-forest-700/60 flex items-center justify-between text-xs text-gold-400 font-semibold">
+            <span>Otwórz folder</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- FOLDER 4 -->
+      <div onclick="openAlbum('folder4')" class="group cursor-pointer bg-forest-800 rounded-2xl overflow-hidden border border-forest-700/80 hover:border-gold-500/60 shadow-lg hover:shadow-2xl transition duration-300 flex flex-col">
+        <div class="relative aspect-[16/10] overflow-hidden">
+          <img src="img/folder4/okladka.jpg" alt="Okładka Folder 4" class="w-full h-full object-cover transition duration-500 group-hover:scale-105 opacity-90 group-hover:opacity-100">
+          <div class="absolute inset-0 bg-gradient-to-t from-forest-950/80 via-transparent to-transparent"></div>
+          <div class="absolute top-4 right-4 bg-forest-900/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-semibold text-gold-400 border border-gold-500/30 flex items-center gap-1.5">
+            <i data-lucide="images" class="w-3.5 h-3.5"></i> <span id="count-folder4">0 zdjęć</span>
+          </div>
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2 text-gold-400 text-xs uppercase font-semibold mb-2">
+              <i data-lucide="folder" class="w-4 h-4"></i> Folder 4
+            </div>
+            <h3 class="font-serif text-xl font-bold text-stone-100 group-hover:text-gold-400 transition">Nazwa folderu 4</h3>
+            <p class="text-xs text-stone-400 mt-2 leading-relaxed">
+              Krótki opis zawartości folderu 4.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-forest-700/60 flex items-center justify-between text-xs text-gold-400 font-semibold">
+            <span>Otwórz folder</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- FOLDER 5 -->
+      <div onclick="openAlbum('folder5')" class="group cursor-pointer bg-forest-800 rounded-2xl overflow-hidden border border-forest-700/80 hover:border-gold-500/60 shadow-lg hover:shadow-2xl transition duration-300 flex flex-col">
+        <div class="relative aspect-[16/10] overflow-hidden">
+          <img src="img/folder5/okladka.jpg" alt="Okładka Folder 5" class="w-full h-full object-cover transition duration-500 group-hover:scale-105 opacity-90 group-hover:opacity-100">
+          <div class="absolute inset-0 bg-gradient-to-t from-forest-950/80 via-transparent to-transparent"></div>
+          <div class="absolute top-4 right-4 bg-forest-900/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-semibold text-gold-400 border border-gold-500/30 flex items-center gap-1.5">
+            <i data-lucide="images" class="w-3.5 h-3.5"></i> <span id="count-folder5">0 zdjęć</span>
+          </div>
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2 text-gold-400 text-xs uppercase font-semibold mb-2">
+              <i data-lucide="folder" class="w-4 h-4"></i> Folder 5
+            </div>
+            <h3 class="font-serif text-xl font-bold text-stone-100 group-hover:text-gold-400 transition">Nazwa folderu 5</h3>
+            <p class="text-xs text-stone-400 mt-2 leading-relaxed">
+              Krótki opis zawartości folderu 5.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-forest-700/60 flex items-center justify-between text-xs text-gold-400 font-semibold">
+            <span>Otwórz folder</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- FOLDER 6 -->
+      <div onclick="openAlbum('folder6')" class="group cursor-pointer bg-forest-800 rounded-2xl overflow-hidden border border-forest-700/80 hover:border-gold-500/60 shadow-lg hover:shadow-2xl transition duration-300 flex flex-col">
+        <div class="relative aspect-[16/10] overflow-hidden">
+          <img src="img/folder6/okladka.jpg" alt="Okładka Folder 6" class="w-full h-full object-cover transition duration-500 group-hover:scale-105 opacity-90 group-hover:opacity-100">
+          <div class="absolute inset-0 bg-gradient-to-t from-forest-950/80 via-transparent to-transparent"></div>
+          <div class="absolute top-4 right-4 bg-forest-900/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-semibold text-gold-400 border border-gold-500/30 flex items-center gap-1.5">
+            <i data-lucide="images" class="w-3.5 h-3.5"></i> <span id="count-folder6">0 zdjęć</span>
+          </div>
+        </div>
+        <div class="p-6 flex-1 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-2 text-gold-400 text-xs uppercase font-semibold mb-2">
+              <i data-lucide="folder" class="w-4 h-4"></i> Folder 6
+            </div>
+            <h3 class="font-serif text-xl font-bold text-stone-100 group-hover:text-gold-400 transition">Nazwa folderu 6</h3>
+            <p class="text-xs text-stone-400 mt-2 leading-relaxed">
+              Krótki opis zawartości folderu 6.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-forest-700/60 flex items-center justify-between text-xs text-gold-400 font-semibold">
+            <span>Otwórz folder</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- PRZEGLĄDARKA ALBUMU (MODAL ZE ZDJĘCIAMI) -->
+  <div id="album-modal" class="fixed inset-0 z-50 bg-black/95 hidden flex-col">
+    <!-- Pasek górny modala -->
+    <div class="p-4 sm:px-8 border-b border-stone-800 flex items-center justify-between bg-stone-950/80 text-white">
+      <div class="flex items-center gap-3">
+        <i data-lucide="folder-open" class="w-5 h-5 text-gold-400"></i>
+        <div>
+          <h4 id="modal-album-title" class="font-serif font-bold text-base sm:text-lg">Tytuł albumu</h4>
+          <span id="modal-image-counter" class="text-xs text-stone-400">Zdjęcie 1 z 4</span>
+        </div>
+      </div>
+      <button onclick="closeAlbumModal()" class="p-2 text-stone-400 hover:text-white rounded-lg hover:bg-stone-800 transition" aria-label="Zamknij">
+        <i data-lucide="x" class="w-7 h-7"></i>
+      </button>
+    </div>
+
+    <!-- Główne okno ze zdjęciem -->
+    <div class="flex-1 relative flex items-center justify-center p-4">
+      <button onclick="prevImage()" class="absolute left-4 z-10 p-3 rounded-full bg-stone-900/80 text-white hover:bg-gold-500 hover:text-forest-900 border border-stone-700 transition" aria-label="Poprzednie">
+        <i data-lucide="chevron-left" class="w-6 h-6"></i>
+      </button>
+      
+      <div class="max-w-5xl max-h-[75vh] flex flex-col items-center">
+        <img id="modal-main-img" src="" alt="Zdjęcie z albumu" class="max-h-[68vh] w-auto rounded-lg shadow-2xl object-contain">
+        <p id="modal-main-caption" class="text-stone-300 text-xs sm:text-sm mt-3 text-center max-w-2xl px-4"></p>
+      </div>
+
+      <button onclick="nextImage()" class="absolute right-4 z-10 p-3 rounded-full bg-stone-900/80 text-white hover:bg-gold-500 hover:text-forest-900 border border-stone-700 transition" aria-label="Następne">
+        <i data-lucide="chevron-right" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- Pasek miniatur na dole -->
+    <div class="p-4 bg-stone-950/90 border-t border-stone-800 overflow-x-auto flex justify-center gap-3" id="modal-thumbnails">
+      <!-- Miniatury generowane przez JS -->
+    </div>
+  </div>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightbox" class="fixed inset-0 z-50 bg-black/95 hidden items-center justify-center p-4">
+    <button onclick="closeLightbox()" class="absolute top-6 right-6 text-stone-400 hover:text-white p-2">
+      <i data-lucide="x" class="w-8 h-8"></i>
+    </button>
+    <div class="max-w-5xl max-h-[90vh] flex flex-col items-center">
+      <img id="lightbox-img" src="" alt="Powiększenie" class="max-h-[80vh] w-auto rounded-lg shadow-2xl object-contain">
+      <p id="lightbox-caption" class="text-stone-300 text-sm mt-4 text-center font-medium"></p>
+    </div>
+  </div>
+
+  <!-- BOGATA OŚ CZASU (Zgodnie z dokumentacją PDF) -->
+  <section id="historia" class="py-24 bg-parchment relative">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-20">
+        <span class="text-gold-600 font-semibold tracking-wider uppercase text-xs">Kronika Miejsca</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-forest-900 mt-2">
+          Burzliwe Dzieje Jaszczurowej
+        </h2>
+        <div class="w-20 h-1 bg-gold-500 mx-auto mt-4 rounded-full"></div>
+        <p class="text-stone-600 mt-4">
+          Od XIV-wiecznego osadnictwa Żegoty z Bieńkowic, przez świetność majątku Thetschlów, po ocalenie przed falami zbiornika wodnego.
+        </p>
+      </div>
+
+      <!-- Timeline Items -->
+      <div class="relative border-l-2 border-gold-500/40 ml-4 sm:ml-32 space-y-12">
+        
+        <!-- XIV w. -->
+        <div class="relative pl-8 group">
+          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-forest-700 border-2 border-gold-500 group-hover:scale-125 transition"></div>
+          <span class="sm:absolute sm:-left-32 sm:top-1 font-serif font-bold text-forest-800 text-lg sm:text-right block w-24">Poł. XIV w.</span>
+          <h3 class="font-serif text-xl font-bold text-forest-900">Powstanie wsi na prawie niemieckim</h3>
+          <p class="text-stone-700 text-sm mt-1 leading-relaxed">
+            Zakładaniem wsi w lasach w okolicach Zembrzyc zajmował się <strong>Żegota z Bieńkowic</strong>. Początki zorganizowanego osadnictwa w dolinie rzeki Skawy.
+          </p>
+        </div>
+
+        <!-- XVII w. -->
+        <div class="relative pl-8 group">
+          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-forest-700 border-2 border-gold-500 group-hover:scale-125 transition"></div>
+          <span class="sm:absolute sm:-left-32 sm:top-1 font-serif font-bold text-forest-800 text-lg sm:text-right block w-24">Pocz. XVII w.</span>
+          <h3 class="font-serif text-xl font-bold text-forest-900">Pierwsze wzmianki o dworze i rody właścicieli</h3>
+          <p class="text-stone-700 text-sm mt-1 leading-relaxed">
+            Pojawiają się pierwsze zachowane źródła o tutejszej siedzibie dworskiej. Dobra jaszczurowskie należały kolejno do rodów: <em>Palczowskich, Witkowskich, Wilkońskich, Pisarzewskich oraz Knesków</em>.
+          </p>
+        </div>
+
+        <!-- Ok. 1880 -->
+        <div class="relative pl-8 group">
+          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-gold-500 border-2 border-forest-900 group-hover:scale-125 transition"></div>
+          <span class="sm:absolute sm:-left-32 sm:top-1 font-serif font-bold text-gold-600 text-lg sm:text-right block w-24">ok. 1880 r.</span>
+          <h3 class="font-serif text-xl font-bold text-forest-900">Majątek w rękach rodziny Thetschlów</h3>
+          <p class="text-stone-700 text-sm mt-1 leading-relaxed">
+            Zakup dóbr przez Thetschlów. Pod koniec XIX wieku majątek prężnie się rozwijał – poza folwarkiem działały tu nowoczesny <strong>tartak parowy, młyn oraz browar</strong>.
+          </p>
+        </div>
+
+        <!-- Okres międzywojenny -->
+        <div class="relative pl-8 group">
+          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-forest-700 border-2 border-gold-500 group-hover:scale-125 transition"></div>
+          <span class="sm:absolute sm:-left-32 sm:top-1 font-serif font-bold text-forest-800 text-lg sm:text-right block w-24">1918–1939</span>
+          <h3 class="font-serif text-xl font-bold text-forest-900">Elektrownia wodna, kawaleria i pensjonat</h3>
+          <p class="text-stone-700 text-sm mt-1 leading-relaxed">
+            W majątku uruchomiono własną elektrownię wodną. Prowadzono cenioną <strong>hodowlę koni dla Wojska Polskiego (kawalerii)</strong>, a w przebudowanej oficynie działał letniskowy pensjonat.
+          </p>
+        </div>
+
+        <!-- 1940 - 1945 -->
+        <div class="relative pl-8 group">
+          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-red-800 border-2 border-white group-hover:scale-125 transition"></div>
+          <span class="sm:absolute sm:-left-32 sm:top-1 font-serif font-bold text-stone-600 text-lg sm:text-right block w-24">1940–1945</span>
+          <h3 class="font-serif text-xl font-bold text-forest-900">Zajęcie majątku i nacjonalizacja PRL</h3>
+          <p class="text-stone-700 text-sm mt-1 leading-relaxed">
+            W lutym 1940 roku majątek skonfiskowały władze niemieckie. W 1945 r. gospodarstwo zostało bezprawnie przejęte przez ówczesne władze PRL (mimo braku podstaw w dekrecie o reformie rolnej).
+          </p>
+        </div>
+
+        <!-- 1952 - 2003 -->
+        <div class="relative pl-8 group">
+          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-forest-700 border-2 border-gold-500 group-hover:scale-125 transition"></div>
+          <span class="sm:absolute sm:-left-32 sm:top-1 font-serif font-bold text-forest-800 text-lg sm:text-right block w-24">1952–2003</span>
+          <h3 class="font-serif text-xl font-bold text-forest-900">Państwowy Dom Dziecka</h3>
+          <p class="text-stone-700 text-sm mt-1 leading-relaxed">
+            W głównym dworze przez ponad pół wieku funkcjonował Państwowy Dom Dziecka. W folwarku prowadzono działalność rolniczą. Po likwidacji placówki w 2003 r. obiekt stał opuszczony.
+          </p>
+        </div>
+
+        <!-- 1986 - 2006 -->
+        <div class="relative pl-8 group">
+          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-forest-700 border-2 border-gold-500 group-hover:scale-125 transition"></div>
+          <span class="sm:absolute sm:-left-32 sm:top-1 font-serif font-bold text-forest-800 text-lg sm:text-right block w-24">1986–2006</span>
+          <h3 class="font-serif text-xl font-bold text-forest-900">Budowa zapory i rozbiórka dolnej wsi</h3>
+          <p class="text-stone-700 text-sm mt-1 leading-relaxed">
+            Rozpoczęcie budowy zapory na Skawie (Zbiornik Świnna Poręba / Jezioro Mucharskie). Wyburzono większość folwarku, a w 2006 roku rozebrano zabudowania zabytkowego browaru. Dwór i park ocalały na wzniesieniu.
+          </p>
+        </div>
+
+        <!-- Grudzień 2007 -->
+        <div class="relative pl-8 group">
+          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-gold-500 border-2 border-forest-900 group-hover:scale-125 transition"></div>
+          <span class="sm:absolute sm:-left-32 sm:top-1 font-serif font-bold text-gold-600 text-lg sm:text-right block w-24">XII 2007 r.</span>
+          <h3 class="font-serif text-xl font-bold text-forest-900">Zwrot majątku prawowitym spadkobiercom</h3>
+          <p class="text-stone-700 text-sm mt-1 leading-relaxed">
+            Po latach starań prawnych spadkobiercy rodziny Thetschlów odzyskują pozostałości zespołu pałacowo-parkowego. Od 2008 roku ruszają pierwsze prace porządkowe i zabezpieczające.
+          </p>
+        </div>
+
+        <!-- 2011 -->
+        <div class="relative pl-8 group">
+          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-forest-700 border-2 border-gold-500 group-hover:scale-125 transition"></div>
+          <span class="sm:absolute sm:-left-32 sm:top-1 font-serif font-bold text-forest-800 text-lg sm:text-right block w-24">2011 r.</span>
+          <h3 class="font-serif text-xl font-bold text-forest-900">Wpis do Rejestru Zabytków</h3>
+          <p class="text-stone-700 text-sm mt-1 leading-relaxed">
+            Pozostałości zespołu pałacowo-parkowego zostają oficjalnie wpisane do rejestru zabytków nieruchomych, co otwiera drogę do ścisłej ochrony konserwatorskiej.
+          </p>
+        </div>
+
+        <!-- 2020 -->
+        <div class="relative pl-8 group">
+          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-gold-500 border-2 border-forest-900 group-hover:scale-125 transition"></div>
+          <span class="sm:absolute sm:-left-32 sm:top-1 font-serif font-bold text-gold-600 text-lg sm:text-right block w-24">2020 r.</span>
+          <h3 class="font-serif text-xl font-bold text-forest-900">Renowacja szczytu z oeil-de-boeuf</h3>
+          <p class="text-stone-700 text-sm mt-1 leading-relaxed">
+            Zakończenie pieczołowitych prac nad neobarokowym, oprofilowanym szczytem dworu wraz ze sztukatorskimi girlandami i owalnym oknem.
+          </p>
+        </div>
+
+        <!-- Przyszłość -->
+        <div class="relative pl-8 group">
+          <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-forest-800 border-2 border-gold-400 group-hover:scale-125 transition"></div>
+          <span class="sm:absolute sm:-left-32 sm:top-1 font-serif font-bold text-forest-800 text-lg sm:text-right block w-24">Dziś</span>
+          <h3 class="font-serif text-xl font-bold text-forest-900">Prace rewitalizacyjne i nowe projekty</h3>
+          <p class="text-stone-700 text-sm mt-1 leading-relaxed">
+            Dalsze prace zabezpieczające, inwentaryzacyjne i adaptacyjne z myślą o przywróceniu pełnej świetności temu unikalnemu zakątkowi Małopolski.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Apel o pamiątki -->
+      <div class="mt-16 bg-white p-8 rounded-2xl border border-stone-200 shadow-sm flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-full bg-forest-50 text-forest-700 flex items-center justify-center shrink-0">
+            <i data-lucide="archive" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <h4 class="font-serif text-lg font-bold text-forest-900">Posiadasz archiwalne fotografie lub dokumenty?</h4>
+            <p class="text-sm text-stone-600 mt-1">
+              Zbieramy materiały, wspomnienia i pamiątki po dawnym majątku Thetschlów, browarze oraz Domu Dziecka. Skontaktuj się z nami!
+            </p>
+          </div>
+        </div>
+        <a href="#kontakt" class="px-5 py-2.5 bg-forest-700 hover:bg-forest-800 text-white rounded-lg text-sm font-semibold whitespace-nowrap">
+          Napisz do nas
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- STREFA WSPÓŁPRACY I INWESTORÓW -->
+  <section id="wspolpraca" class="py-24 bg-white border-t border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <div class="lg:col-span-5">
+          <span class="text-gold-600 font-semibold tracking-wider uppercase text-xs">Potencjał Przestrzeni</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest-900 mt-2 mb-6">
+            Współpraca, Dzierżawa &amp; Inwestycje
+          </h2>
+          <p class="text-stone-700 leading-relaxed mb-4">
+            Zespół pałacowo-parkowy w Jaszczurowej posiada strategiczne położenie w bezpośredniej bliskości Jeziora Mucharskiego oraz wydane <strong>Warunki Zabudowy (WZ)</strong> pod działalność rekreacyjno-turystyczną.
+          </p>
+          <p class="text-stone-700 leading-relaxed mb-6">
+            Poszukujemy odpowiedzialnych partnerów, inwestorów i instytucji kultury, którzy z poszanowaniem tkanki zabytkowej chcą rozwijać to miejsce.
+          </p>
+          <a href="#kontakt" class="inline-flex items-center gap-2 text-forest-800 font-bold hover:text-gold-600 transition">
+            Skontaktuj się w sprawie partnerstwa <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+
+        <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div class="p-6 bg-parchment rounded-xl border border-stone-200">
+            <i data-lucide="utensils" class="w-8 h-8 text-gold-500 mb-3"></i>
+            <h3 class="font-serif text-lg font-bold text-forest-900">Gastronomia i Kawiarnia</h3>
+            <p class="text-xs text-stone-600 mt-2 leading-relaxed">
+              Możliwość dzierżawy wyznaczonej strefy pod stylową kawiarnię parkową, małą gastronomię lub ogródek letni.
+            </p>
+          </div>
+          <div class="p-6 bg-parchment rounded-xl border border-stone-200">
+            <i data-lucide="palette" class="w-8 h-8 text-gold-500 mb-3"></i>
+            <h3 class="font-serif text-lg font-bold text-forest-900">Wydarzenia Kulturalne</h3>
+            <p class="text-xs text-stone-600 mt-2 leading-relaxed">
+              Plenery malarskie, warsztaty rzemiosła, koncerty kameralne i spotkania historyczne w unikalnym otoczeniu.
+            </p>
+          </div>
+          <div class="p-6 bg-parchment rounded-xl border border-stone-200">
+            <i data-lucide="camera" class="w-8 h-8 text-gold-500 mb-3"></i>
+            <h3 class="font-serif text-lg font-bold text-forest-900">Sesje Zdjęciowe i Film</h3>
+            <p class="text-xs text-stone-600 mt-2 leading-relaxed">
+              Udostępnianie plenerów parkowych i zabytkowych elewacji do produkcji filmowych, teledysków i sesji okolicznościowych.
+            </p>
+          </div>
+          <div class="p-6 bg-parchment rounded-xl border border-stone-200">
+            <i data-lucide="handshake" class="w-8 h-8 text-gold-500 mb-3"></i>
+            <h3 class="font-serif text-lg font-bold text-forest-900">Projekty Konserwatorskie</h3>
+            <p class="text-xs text-stone-600 mt-2 leading-relaxed">
+              Partnerstwa w ramach programów ministerialnych, funduszy europejskich i mecenatu zabytków.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WSPARCIE I DAROWIZNY -->
+  <section id="darowizna" class="py-20 bg-forest-900 text-white relative">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="w-14 h-14 rounded-full bg-forest-800 text-gold-400 flex items-center justify-center mx-auto mb-6 border border-gold-500/40">
+        <i data-lucide="heart" class="w-7 h-7"></i>
+      </div>
+      <h2 class="font-serif text-3xl sm:text-5xl font-bold text-stone-100 mb-4">
+        Wesprzyj ratowanie zabytku w Jaszczurowej
+      </h2>
+      <p class="text-stone-300 max-w-2xl mx-auto mb-10 text-sm sm:text-base leading-relaxed">
+        Fundacja im. Rodziny Thetschlów prowadzi prace renowacyjne i porządkowe dzięki zaangażowaniu społecznemu i darowiznom. Każda przekazana kwota wspiera ochronę tego cennego świadka historii Małopolski.
+      </p>
+
+      <!-- Karta z danymi do przelewu -->
+      <div class="bg-forest-800/90 border border-gold-500/30 rounded-2xl p-6 sm:p-8 text-left shadow-2xl">
+        <div class="text-xs text-gold-400 font-bold uppercase tracking-wider mb-2">Dane do przelewu darowizny:</div>
+        <div class="text-sm text-stone-200 font-medium mb-1">Fundacja im. Rodziny Thetschlów</div>
+        <div class="text-xs text-stone-400 mb-4">os. Kościuszkowskie 6/466, 31-858 Kraków</div>
+        
+        <div class="bg-forest-900/80 border border-forest-700 p-4 rounded-xl flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div>
+            <div class="text-[11px] text-stone-400 uppercase tracking-wider font-semibold">Numer rachunku bankowego (mBank):</div>
+            <div id="account-number" class="font-mono text-base sm:text-xl font-bold text-gold-400 tracking-wider">
+              88 1140 2004 0000 3002 7673 0176
+            </div>
+          </div>
+          <button onclick="copyAccount()" id="copy-btn" class="w-full sm:w-auto px-4 py-2.5 bg-gold-500 hover:bg-gold-600 text-forest-900 rounded-lg text-xs font-bold transition flex items-center justify-center gap-1.5 shrink-0">
+            <i data-lucide="copy" class="w-4 h-4"></i> Kopiuj numer
+          </button>
+        </div>
+
+        <div class="mt-4 text-xs text-stone-400 flex items-center gap-2">
+          <i data-lucide="info" class="w-4 h-4 text-gold-500 shrink-0"></i>
+          <span>Tytuł przelewu: <em>Darowizna na cele statutowe – ochrona zabytku w Jaszczurowej</em></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAKT I FORMULARZ -->
+  <section id="kontakt" class="py-24 bg-parchment">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+        
+        <!-- Lewa kolumna: Dane -->
+        <div class="lg:col-span-5 space-y-8">
+          <div>
+            <span class="text-gold-600 font-semibold tracking-wider uppercase text-xs">Jesteśmy do dyspozycji</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest-900 mt-1">Skontaktuj się z Fundacją</h2>
+            <p class="text-stone-600 mt-3 text-sm">
+              Odpowiemy na zapytania dotyczące historii majątku, wolontariatu, propozycji współpracy i kwerend historycznych.
+            </p>
+          </div>
+
+          <div class="space-y-4">
+            <div class="flex items-start gap-4 p-4 bg-white rounded-xl border border-stone-200">
+              <div class="w-10 h-10 rounded-lg bg-forest-50 text-forest-700 flex items-center justify-center shrink-0">
+                <i data-lucide="map-pin" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="text-xs text-stone-400 uppercase font-semibold">Lokalizacja Zespołu:</div>
+                <div class="text-sm font-bold text-forest-900">Jaszczurowa 1, 34-106 Mucharz</div>
+                <div class="text-xs text-stone-500">powiat wadowicki, woj. małopolskie</div>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-4 bg-white rounded-xl border border-stone-200">
+              <div class="w-10 h-10 rounded-lg bg-forest-50 text-forest-700 flex items-center justify-center shrink-0">
+                <i data-lucide="phone" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="text-xs text-stone-400 uppercase font-semibold">Telefon:</div>
+                <a href="tel:+48602576720" class="text-sm font-bold text-forest-900 hover:text-gold-600 transition block">+48 602 576 720</a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-4 p-4 bg-white rounded-xl border border-stone-200">
+              <div class="w-10 h-10 rounded-lg bg-forest-50 text-forest-700 flex items-center justify-center shrink-0">
+                <i data-lucide="building" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <div class="text-xs text-stone-400 uppercase font-semibold">Siedziba prawna i rejestr:</div>
+                <div class="text-xs text-stone-700 mt-1">os. Kościuszkowskie 6/466, 31-858 Kraków</div>
+                <div class="text-xs text-stone-500 mt-1">
+                  KRS: <strong>0000665066</strong> | NIP: <strong>6783166061</strong> | REGON: <strong>366639276</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Prawa kolumna: Formularz -->
+        <div class="lg:col-span-7 bg-white p-8 sm:p-10 rounded-2xl border border-stone-200 shadow-sm">
+          <h3 class="font-serif text-2xl font-bold text-forest-900 mb-6">Napisz wiadomość</h3>
+          <form class="space-y-4" onsubmit="event.preventDefault(); alert('Dziękujemy za wiadomość! Odpowiemy najszybciej jak to możliwe.');">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold text-stone-700 uppercase mb-1">Imię i nazwisko</label>
+                <input type="text" required class="w-full px-4 py-2.5 rounded-lg border border-stone-300 text-sm focus:outline-none focus:border-forest-700 focus:ring-1 focus:ring-forest-700" placeholder="Jan Kowalski">
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-stone-700 uppercase mb-1">Adres e-mail</label>
+                <input type="email" required class="w-full px-4 py-2.5 rounded-lg border border-stone-300 text-sm focus:outline-none focus:border-forest-700 focus:ring-1 focus:ring-forest-700" placeholder="jan@przyklad.pl">
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 uppercase mb-1">Temat kontaktu</label>
+              <select class="w-full px-4 py-2.5 rounded-lg border border-stone-300 text-sm focus:outline-none focus:border-forest-700 focus:ring-1 focus:ring-forest-700 bg-white">
+                <option>Współpraca / Inwestycje</option>
+                <option>Materiały historyczne / Zdjęcia / Pamiątki</option>
+                <option>Zapytanie ogólne do Zarządu</option>
+                <option>Wolontariat i wsparcie prac</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-stone-700 uppercase mb-1">Treść wiadomości</label>
+              <textarea rows="4" required class="w-full px-4 py-2.5 rounded-lg border border-stone-300 text-sm focus:outline-none focus:border-forest-700 focus:ring-1 focus:ring-forest-700" placeholder="Twoja wiadomość..."></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-3 bg-forest-700 hover:bg-forest-800 text-white rounded-lg text-sm font-semibold tracking-wide transition shadow-sm">
+              Wyślij wiadomość
+            </button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- MAPA DOJAZDU (ładowana dopiero po zgodzie na cookies) -->
+      <div id="map-container" class="mt-16 rounded-2xl overflow-hidden border border-stone-200 shadow-sm h-80 bg-forest-50 flex flex-col items-center justify-center p-6 text-center">
+        <div class="w-12 h-12 rounded-full bg-forest-100 text-forest-700 flex items-center justify-center mb-3">
+          <i data-lucide="map-pin" class="w-6 h-6"></i>
+        </div>
+        <h4 class="font-serif text-xl font-bold text-forest-900">Mapa dojazdu (Google Maps)</h4>
+        <p class="text-xs sm:text-sm text-stone-600 mt-1.5 max-w-md">
+          Ze względu na ochronę prywatności mapa Google jest zablokowana do czasu zaakceptowania plików cookies zewnętrznych.
+        </p>
+        <div class="mt-5 flex flex-wrap justify-center gap-3">
+          <button onclick="acceptCookies('all')" class="px-5 py-2.5 bg-forest-700 hover:bg-forest-800 text-white rounded-lg text-xs font-semibold transition shadow-sm">
+            Zaakceptuj cookies i załaduj mapę
+          </button>
+          <a href="https://maps.google.com/?q=Jaszczurowa+1,+34-106+Mucharz" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-white hover:bg-stone-50 text-forest-800 border border-stone-300 rounded-lg text-xs font-semibold transition">
+            Otwórz w Google Maps
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-forest-900 text-stone-400 text-xs py-10 border-t border-forest-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <div>
+        <p>© 2007–2026 <strong>Fundacja im. Rodziny Thetschlów</strong>. Wszelkie prawa zastrzeżone.</p>
+        <p class="text-[11px] text-stone-500 mt-1">Administracja zespołu pałacowo-parkowego w Jaszczurowej.</p>
+      </div>
+      <div class="flex items-center space-x-6 text-stone-400">
+        <a href="#o-fundacji" class="hover:text-gold-400 transition">O fundacji</a>
+        <a href="fundacja.html" class="hover:text-gold-400 transition">Charakter Fundacji</a>
+        <a href="#obiekty-i-park" class="hover:text-gold-400 transition">Zabytki</a>
+        <a href="#galeria" class="hover:text-gold-400 transition">Galeria</a>
+        <a href="#historia" class="hover:text-gold-400 transition">Kalendarium</a>
+        <a href="#kontakt" class="hover:text-gold-400 transition">Kontakt</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- COOKIE CONSENT BANNER -->
+  <div id="cookie-banner" class="fixed bottom-4 left-4 right-4 md:left-auto md:right-6 md:bottom-6 md:max-w-md z-50 bg-forest-900/95 backdrop-blur-md text-stone-200 border border-gold-500/40 rounded-2xl p-6 shadow-2xl hidden transition-all duration-300">
+    <div class="flex items-start gap-3.5">
+      <div class="w-10 h-10 rounded-xl bg-forest-800 text-gold-400 flex items-center justify-center shrink-0 border border-gold-500/30">
+        <i data-lucide="cookie" class="w-5 h-5"></i>
+      </div>
+      <div>
+        <h4 class="font-serif text-lg font-bold text-stone-100 leading-tight">Szanujemy Twoją prywatność</h4>
+        <p class="text-xs text-stone-300 mt-1.5 leading-relaxed">
+          Strona Fundacji im. Rodziny Thetschlów wykorzystuje pliki cookies (ciasteczka) w celu zapewnienia prawidłowego działania witryny, wyświetlania mapy dojazdu oraz analizy ruchu.
+        </p>
+        <div class="mt-4 flex flex-wrap items-center gap-2.5">
+          <button onclick="acceptCookies('all')" class="px-4 py-2 bg-gold-500 hover:bg-gold-600 text-forest-900 rounded-lg text-xs font-bold transition shadow-sm">
+            Akceptuję wszystkie
+          </button>
+          <button onclick="acceptCookies('essential')" class="px-4 py-2 bg-forest-800 hover:bg-forest-700 text-stone-200 border border-stone-600/50 rounded-lg text-xs font-medium transition">
+            Tylko niezbędne
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SKRYPTY INTERAKCJI -->
+  <script>
+    // Inicjalizacja ikon Lucide
+    lucide.createIcons();
+
+    // Menu mobilne
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Kopiowanie numeru konta
+    function copyAccount() {
+      const acc = document.getElementById('account-number').innerText.replace(/\s+/g, '');
+      navigator.clipboard.writeText(acc).then(() => {
+        const btn = document.getElementById('copy-btn');
+        btn.innerHTML = '<i data-lucide="check" class="w-4 h-4"></i> Skopiowano!';
+        lucide.createIcons();
+        setTimeout(() => {
+          btn.innerHTML = '<i data-lucide="copy" class="w-4 h-4"></i> Kopiuj numer';
+          lucide.createIcons();
+        }, 2500);
+      });
+    }
+
+    // BAZA DANYCH 6 FOLDERÓW (SCHEMAT DO UZUPEŁNIENIA)
+const albums = {
+  folder1: {
+    title: "Lata 2010-2012",
+    images: [
+      { url: "img/folder1/zdjecie1.jpg", caption: "Podpis pod zdjęciem 1" },
+      { url: "img/folder1/zdjecie2.jpg", caption: "Podpis pod zdjęciem 2" },
+      { url: "img/folder1/zdjecie3.jpg", caption: "Podpis pod zdjęciem 3" },
+      { url: "img/folder1/zdjecie4.jpg", caption: "Podpis pod zdjęciem 4" },
+      { url: "img/folder1/zdjecie5.jpg", caption: "Podpis pod zdjęciem 5" },
+      { url: "img/folder1/zdjecie6.jpg", caption: "Podpis pod zdjęciem 6" },
+      { url: "img/folder1/zdjecie7.jpg", caption: "Podpis pod zdjęciem 7" },
+      { url: "img/folder1/zdjecie8.jpg", caption: "Podpis pod zdjęciem 8" },
+      { url: "img/folder1/zdjecie9.jpg", caption: "Podpis pod zdjęciem 9" },
+      { url: "img/folder1/zdjecie10.jpg", caption: "Podpis pod zdjęciem 10" },
+      { url: "img/folder1/zdjecie12.jpg", caption: "Podpis pod zdjęciem 12" },
+      { url: "img/folder1/zdjecie13.jpg", caption: "Podpis pod zdjęciem 13" },
+      { url: "img/folder1/zdjecie14.jpg", caption: "Podpis pod zdjęciem 14" },
+      { url: "img/folder1/zdjecie15.jpg", caption: "Podpis pod zdjęciem 15" },
+      { url: "img/folder1/zdjecie16.jpg", caption: "Podpis pod zdjęciem 16" },
+      { url: "img/folder1/zdjecie17.jpg", caption: "Podpis pod zdjęciem 17" },
+      { url: "img/folder1/zdjecie18.jpg", caption: "Podpis pod zdjęciem 18" },
+      { url: "img/folder1/zdjecie19.jpg", caption: "Podpis pod zdjęciem 19" },
+      { url: "img/folder1/zdjecie20.jpg", caption: "Podpis pod zdjęciem 20" },
+      { url: "img/folder1/zdjecie21.jpg", caption: "Podpis pod zdjęciem 21" },
+      { url: "img/folder1/zdjecie22.jpg", caption: "Podpis pod zdjęciem 22" },
+      { url: "img/folder1/zdjecie23.jpg", caption: "Podpis pod zdjęciem 23" },
+      { url: "img/folder1/zdjecie24.jpg", caption: "Podpis pod zdjęciem 24" },
+      { url: "img/folder1/zdjecie25.jpg", caption: "Podpis pod zdjęciem 25" },
+      { url: "img/folder1/zdjecie26.jpg", caption: "Podpis pod zdjęciem 26" },
+      { url: "img/folder1/zdjecie27.jpg", caption: "Podpis pod zdjęciem 27" },
+      { url: "img/folder1/zdjecie28.jpg", caption: "Podpis pod zdjęciem 28" }
+    ]
+  },
+  folder2: {
+    title: "Dwór zimą",
+    images: [
+      { url: "img/folder2/zdjecie1.jpg", caption: "Podpis pod zdjęciem 1" },
+      { url: "img/folder2/zdjecie2.jpg", caption: "Podpis pod zdjęciem 2" },
+      { url: "img/folder2/zdjecie3.jpg", caption: "Podpis pod zdjęciem 3" },
+      { url: "img/folder2/zdjecie4.jpg", caption: "Podpis pod zdjęciem 4" },
+      { url: "img/folder2/zdjecie5.jpg", caption: "Podpis pod zdjęciem 5" },
+      { url: "img/folder2/zdjecie6.jpg", caption: "Podpis pod zdjęciem 6" },
+      { url: "img/folder2/zdjecie7.jpg", caption: "Podpis pod zdjęciem 7" },
+      { url: "img/folder2/zdjecie8.jpg", caption: "Podpis pod zdjęciem 8" },
+      { url: "img/folder2/zdjecie9.jpg", caption: "Podpis pod zdjęciem 9" },
+      { url: "img/folder2/zdjecie10.jpg", caption: "Podpis pod zdjęciem 10" },
+      { url: "img/folder2/zdjecie12.jpg", caption: "Podpis pod zdjęciem 12" },
+      { url: "img/folder2/zdjecie13.jpg", caption: "Podpis pod zdjęciem 13" }
+    ]
+  },
+  folder3: {
+    title: "Tytuł folderu 3 w oknie podglądu",
+    images: [
+      { url: "img/folder3/zdjecie1.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie2.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie3.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie4.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie5.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie6.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie7.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie8.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie9.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie10.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie12.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie13.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie14.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie15.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie16.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie17.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie18.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie19.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie20.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie21.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie22.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie23.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie24.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie25.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie26.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie27.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie28.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie29.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie30.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie31.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie32.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie33.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie34.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie35.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie36.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie37.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder3/zdjecie38.jpg", caption: "Autor: Radosław Jaworski" }
+    ]
+  },
+  folder4: {
+    title: "Małopolskie dni dziedzictwa",
+    images: [
+      { url: "img/folder4/zdjecie1.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder4/zdjecie2.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder4/zdjecie3.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder4/zdjecie4.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder4/zdjecie5.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder4/zdjecie6.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder4/zdjecie7.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder4/zdjecie8.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder4/zdjecie9.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder4/zdjecie10.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder4/zdjecie12.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder4/zdjecie13.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder4/zdjecie14.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder4/zdjecie15.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder4/zdjecie16.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder4/zdjecie17.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder4/zdjecie18.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder4/zdjecie19.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder4/zdjecie20.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder4/zdjecie21.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder4/zdjecie22.jpg", caption: "Autor: Radosław Jaworski" },
+      { url: "img/folder4/zdjecie23.jpg", caption: "Podpis pod zdjęciem 23" },
+      { url: "img/folder4/zdjecie24.jpg", caption: "Podpis pod zdjęciem 24" },
+      { url: "img/folder4/zdjecie25.jpg", caption: "Podpis pod zdjęciem 25" },
+      { url: "img/folder4/zdjecie26.jpg", caption: "Podpis pod zdjęciem 26" },
+      { url: "img/folder4/zdjecie27.jpg", caption: "Podpis pod zdjęciem 27" },
+      { url: "img/folder4/zdjecie28.jpg", caption: "Podpis pod zdjęciem 28" },
+      { url: "img/folder4/zdjecie29.jpg", caption: "Podpis pod zdjęciem 29" }
+    ]
+  },
+  folder5: {
+    title: "Z lotu ptaka",
+    images: [
+      { url: "img/folder5/zdjecie1.jpg", caption: "Podpis pod zdjęciem 1" },
+      { url: "img/folder5/zdjecie2.jpg", caption: "Podpis pod zdjęciem 2" },
+      { url: "img/folder5/zdjecie3.jpg", caption: "Podpis pod zdjęciem 3" },
+      { url: "img/folder5/zdjecie4.jpg", caption: "Podpis pod zdjęciem 4" },
+      { url: "img/folder5/zdjecie5.jpg", caption: "Podpis pod zdjęciem 5" },
+      { url: "img/folder5/zdjecie6.jpg", caption: "Podpis pod zdjęciem 6" }
+    ]
+  },
+  folder6: {
+    title: "Tytuł folderu 6 w oknie podglądu",
+    images: [
+      { url: "img/folder6/zdjecie1.jpg", caption: "Podpis pod zdjęciem 1" }
+    ]
+  }
+};
+
+// Automatyczne przeliczanie i formatowanie liczników zdjęć dla każdego folderu
+Object.keys(albums).forEach(key => {
+  const counterEl = document.getElementById(`count-${key}`);
+  if (counterEl) {
+    const len = albums[key].images.length;
+    let suffix = 'zdjęć';
+    if (len === 1) suffix = 'zdjęcie';
+    else if (len >= 2 && len <= 4) suffix = 'zdjęcia';
+    counterEl.innerText = `${len} ${suffix}`;
+  }
+});
+
+    let currentAlbumKey = null;
+    let currentImageIndex = 0;
+
+    // Pomocnicza funkcja czystego i bezwzględnego zamykania okna
+    function hideModalElement() {
+      const modal = document.getElementById('album-modal');
+      if (modal) {
+        modal.style.display = 'none';
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    // Otwieranie albumu
+    function openAlbum(albumKey) {
+      currentAlbumKey = albumKey;
+      currentImageIndex = 0;
+      const album = albums[albumKey];
+      if (!album) return;
+      
+      document.getElementById('modal-album-title').innerText = album.title;
+      renderActiveImage();
+      renderThumbnails();
+
+      const modal = document.getElementById('album-modal');
+      modal.style.display = 'flex';
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.classList.add('overflow-hidden');
+      lucide.createIcons();
+
+      // Dodajemy wirtualny stan modala do historii przeglądarki
+      history.pushState({ modalOpen: true }, '', '#album');
+    }
+
+    // Zamykanie przyciskiem "X" lub klawiszem ESC
+    function closeAlbumModal() {
+      hideModalElement();
+      // Jeśli w pasku adresu wciąż wisi #album, cofamy historię
+      if (window.location.hash === '#album') {
+        history.back();
+      }
+    }
+
+    // Niezawodna reakcja na przycisk / gest "Wstecz" w telefonie
+    window.addEventListener('popstate', (event) => {
+      hideModalElement();
+    });
+
+    function renderActiveImage() {
+      const album = albums[currentAlbumKey];
+      if (!album || !album.images[currentImageIndex]) return;
+      const imgData = album.images[currentImageIndex];
+      
+      document.getElementById('modal-main-img').src = imgData.url;
+      document.getElementById('modal-main-caption').innerText = imgData.caption;
+      document.getElementById('modal-image-counter').innerText = `Zdjęcie ${currentImageIndex + 1} z ${album.images.length}`;
+
+      const thumbs = document.querySelectorAll('.album-thumb');
+      thumbs.forEach((t, i) => {
+        if (i === currentImageIndex) {
+          t.classList.add('border-gold-500', 'opacity-100');
+          t.classList.remove('border-transparent', 'opacity-50');
+        } else {
+          t.classList.remove('border-gold-500', 'opacity-100');
+          t.classList.add('border-transparent', 'opacity-50');
+        }
+      });
+    }
+
+    function renderThumbnails() {
+      const album = albums[currentAlbumKey];
+      const container = document.getElementById('modal-thumbnails');
+      container.innerHTML = '';
+
+      album.images.forEach((img, idx) => {
+        const thumb = document.createElement('img');
+        thumb.src = img.url;
+        thumb.alt = 'Miniatura';
+        thumb.className = `album-thumb w-16 h-12 object-cover rounded cursor-pointer border-2 transition ${idx === currentImageIndex ? 'border-gold-500 opacity-100' : 'border-transparent opacity-50 hover:opacity-80'}`;
+        thumb.onclick = () => {
+          currentImageIndex = idx;
+          renderActiveImage();
+        };
+        container.appendChild(thumb);
+      });
+    }
+
+    function nextImage() {
+      const album = albums[currentAlbumKey];
+      if (!album) return;
+      currentImageIndex = (currentImageIndex + 1) % album.images.length;
+      renderActiveImage();
+    }
+
+    function prevImage() {
+      const album = albums[currentAlbumKey];
+      if (!album) return;
+      currentImageIndex = (currentImageIndex - 1 + album.images.length) % album.images.length;
+      renderActiveImage();
+    }
+
+    // Sterowanie klawiaturą (Strzałki i ESC)
+    window.addEventListener('keydown', (e) => {
+      const modal = document.getElementById('album-modal');
+      if (modal && !modal.classList.contains('hidden')) {
+        if (e.key === 'ArrowRight') nextImage();
+        if (e.key === 'ArrowLeft') prevImage();
+        if (e.key === 'Escape') closeAlbumModal();
+      }
+    });
+
+    // Funkcja dynamicznie ładująca mapę Google
+    function loadGoogleMap() {
+      const container = document.getElementById('map-container');
+      if (!container) return;
+
+      container.classList.remove('flex', 'flex-col', 'items-center', 'justify-center', 'p-6', 'text-center', 'bg-forest-50');
+      container.innerHTML = `
+        <iframe 
+          title="Mapa dojazdu do Jaszczurowej"
+          class="w-full h-full border-0" 
+          src="https://maps.google.com/maps?q=Jaszczurowa%201,%2034-106%20Mucharz&t=&z=14&ie=UTF8&iwloc=&output=embed" 
+          loading="lazy">
+        </iframe>
+      `;
+    }
+
+    // OBSŁUGA BANERA CIASTECZEK (COOKIES) I MAPY
+    document.addEventListener('DOMContentLoaded', () => {
+      const cookieConsent = localStorage.getItem('jaszczurowa_cookie_consent');
+      const banner = document.getElementById('cookie-banner');
+
+      if (cookieConsent === 'all') {
+        loadGoogleMap();
+      } else if (!cookieConsent && banner) {
+        setTimeout(() => {
+          banner.classList.remove('hidden');
+          lucide.createIcons();
+        }, 600);
+      }
+    });
+
+    function acceptCookies(choice) {
+      localStorage.setItem('jaszczurowa_cookie_consent', choice);
+
+      const banner = document.getElementById('cookie-banner');
+      if (banner) {
+        banner.classList.add('hidden');
+      }
+
+      if (choice === 'all') {
+        loadGoogleMap();
+      }
+    }
+  </script>
+</body>
+</html>
