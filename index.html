@@ -907,7 +907,7 @@
       </div>
 
       <!-- MAPA DOJAZDU (ładowana dopiero po zgodzie na cookies) -->
-      <div id="map-container" class="mt-16 rounded-2xl overflow-hidden border border-stone-200 shadow-sm h-80 bg-forest-50 flex flex-col items-center justify-center p-6 text-center">
+      <div id="map-container" class="mt-16 rounded-2xl overflow-hidden border border-stone-200 shadow-sm w-full aspect-[4/3] sm:aspect-[16/9] lg:aspect-[21/9] min-h-[300px] max-h-[500px] bg-forest-50 flex flex-col items-center justify-center p-6 text-center">
         <div class="w-12 h-12 rounded-full bg-forest-100 text-forest-700 flex items-center justify-center mb-3">
           <i data-lucide="map-pin" class="w-6 h-6"></i>
         </div>
@@ -919,9 +919,7 @@
           <button onclick="acceptCookies('all')" class="px-5 py-2.5 bg-forest-700 hover:bg-forest-800 text-white rounded-lg text-xs font-semibold transition shadow-sm">
             Zaakceptuj cookies i załaduj mapę
           </button>
-          <a href="https://maps.google.com/?q=Jaszczurowa+1,+34-106+Mucharz" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-white hover:bg-stone-50 text-forest-800 border border-stone-300 rounded-lg text-xs font-semibold transition">
-            Otwórz w Google Maps
-          </a>
+        <a href="https://maps.app.goo.gl/JTq7zLZzKMgZs2gK7" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-white hover:bg-stone-50 text-forest-800 border border-stone-300 rounded-lg text-xs font-semibold transition">          </a>
         </div>
       </div>
 
@@ -1266,6 +1264,7 @@ Object.keys(albums).forEach(key => {
     });
 
     // Funkcja dynamicznie ładująca mapę Google
+    // Funkcja dynamicznie ładująca mapę Google
     function loadGoogleMap() {
       const container = document.getElementById('map-container');
       if (!container) return;
@@ -1273,10 +1272,12 @@ Object.keys(albums).forEach(key => {
       container.classList.remove('flex', 'flex-col', 'items-center', 'justify-center', 'p-6', 'text-center', 'bg-forest-50');
       container.innerHTML = `
         <iframe 
-          title="Mapa dojazdu do Jaszczurowej"
+          title="Mapa dojazdu do Dworu Thetschlów w Jaszczurowej"
           class="w-full h-full border-0" 
-          src="https://maps.google.com/maps?q=Jaszczurowa%201,%2034-106%20Mucharz&t=&z=14&ie=UTF8&iwloc=&output=embed" 
-          loading="lazy">
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2330.0141722213607!2d19.538027376020576!3d49.80957743330193!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4716878288910669%3A0xa1212e56fbdd8931!2sDw%C3%B3r%20Thetschl%C3%B3w%20w%20Jaszczurowej!5e1!3m2!1spl!2spl!4v1798810484746!5m2!1spl!2spl" 
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="strict-origin-when-cross-origin">
         </iframe>
       `;
     }
