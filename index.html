@@ -865,22 +865,21 @@
 
         <!-- Prawa kolumna: Formularz -->
         <div class="lg:col-span-7 bg-white p-8 sm:p-10 rounded-2xl border border-stone-200 shadow-sm">
-          <h3 class="font-serif text-2xl font-bold text-forest-900 mb-6">Napisz wiadomość</h3>
-          <form class="space-y-4" onsubmit="event.preventDefault(); alert('Dziękujemy za wiadomość! Odpowiemy najszybciej jak to możliwe.');">
+          <h3 class="font-serif text-2xl font-bold text-forest-900 mb-6">Napisz wiadomość</h3><form id="contact-form" class="space-y-4" action="https://formspree.io/f/xwlbzjld" method="POST">
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
                 <label class="block text-xs font-semibold text-stone-700 uppercase mb-1">Imię i nazwisko</label>
-                <input type="text" required class="w-full px-4 py-2.5 rounded-lg border border-stone-300 text-sm focus:outline-none focus:border-forest-700 focus:ring-1 focus:ring-forest-700" placeholder="Jan Kowalski">
+                <input type="text" name="imie_i_nazwisko" required class="w-full px-4 py-2.5 rounded-lg border border-stone-300 text-sm focus:outline-none focus:border-forest-700 focus:ring-1 focus:ring-forest-700" placeholder="Jan Kowalski">
               </div>
               <div>
                 <label class="block text-xs font-semibold text-stone-700 uppercase mb-1">Adres e-mail</label>
-                <input type="email" required class="w-full px-4 py-2.5 rounded-lg border border-stone-300 text-sm focus:outline-none focus:border-forest-700 focus:ring-1 focus:ring-forest-700" placeholder="jan@przyklad.pl">
+                <input type="email" name="email" required class="w-full px-4 py-2.5 rounded-lg border border-stone-300 text-sm focus:outline-none focus:border-forest-700 focus:ring-1 focus:ring-forest-700" placeholder="jan@przyklad.pl">
               </div>
             </div>
 
             <div>
               <label class="block text-xs font-semibold text-stone-700 uppercase mb-1">Temat kontaktu</label>
-              <select class="w-full px-4 py-2.5 rounded-lg border border-stone-300 text-sm focus:outline-none focus:border-forest-700 focus:ring-1 focus:ring-forest-700 bg-white">
+              <select name="temat" class="w-full px-4 py-2.5 rounded-lg border border-stone-300 text-sm focus:outline-none focus:border-forest-700 focus:ring-1 focus:ring-forest-700 bg-white">
                 <option>Współpraca / Inwestycje</option>
                 <option>Materiały historyczne / Zdjęcia / Pamiątki</option>
                 <option>Zapytanie ogólne do Zarządu</option>
@@ -890,12 +889,18 @@
 
             <div>
               <label class="block text-xs font-semibold text-stone-700 uppercase mb-1">Treść wiadomości</label>
-              <textarea rows="4" required class="w-full px-4 py-2.5 rounded-lg border border-stone-300 text-sm focus:outline-none focus:border-forest-700 focus:ring-1 focus:ring-forest-700" placeholder="Twoja wiadomość..."></textarea>
+              <textarea name="wiadomosc" rows="4" required class="w-full px-4 py-2.5 rounded-lg border border-stone-300 text-sm focus:outline-none focus:border-forest-700 focus:ring-1 focus:ring-forest-700" placeholder="Twoja wiadomość..."></textarea>
             </div>
 
-            <button type="submit" class="w-full py-3 bg-forest-700 hover:bg-forest-800 text-white rounded-lg text-sm font-semibold tracking-wide transition shadow-sm">
+            <!-- Pole-pułapka antyspamowa -->
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+            <button id="submit-btn" type="submit" class="w-full py-3 bg-forest-700 hover:bg-forest-800 text-white rounded-lg text-sm font-semibold tracking-wide transition shadow-sm">
               Wyślij wiadomość
             </button>
+
+            <!-- Komunikat po wysłaniu -->
+            <div id="form-status" class="hidden rounded-lg p-3 text-sm font-medium text-center"></div>
           </form>
         </div>
 
@@ -1302,6 +1307,43 @@ Object.keys(albums).forEach(key => {
       if (choice === 'all') {
         loadGoogleMap();
       }
+    }
+    // Wysyłka formularza kontaktowego w tle (bez przekierowania)
+    const contactForm = document.getElementById('contact-form');
+    if (contactForm) {
+      contactForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const status = document.getElementById('form-status');
+        const btn = document.getElementById('submit-btn');
+        const originalText = btn.innerText;
+
+        btn.disabled = true;
+        btn.innerText = 'Wysyłanie...';
+        status.classList.add('hidden');
+
+        try {
+          const response = await fetch(contactForm.action, {
+            method: contactForm.method,
+            body: new FormData(contactForm),
+            headers: { 'Accept': 'application/json' }
+          });
+
+          if (response.ok) {
+            status.innerText = 'Dziękujemy! Wiadomość została wysłana. Odpowiemy najszybciej jak to możliwe.';
+            status.className = 'rounded-lg p-3 text-sm font-medium text-center bg-forest-100 text-forest-900 border border-forest-600/20';
+            contactForm.reset();
+          } else {
+            status.innerText = 'Nie udało się wysłać wiadomości. Spróbuj ponownie lub zadzwoń do nas.';
+            status.className = 'rounded-lg p-3 text-sm font-medium text-center bg-red-50 text-red-800 border border-red-200';
+          }
+        } catch (error) {
+          status.innerText = 'Wystąpił błąd połączenia. Spróbuj ponownie za chwilę.';
+          status.className = 'rounded-lg p-3 text-sm font-medium text-center bg-red-50 text-red-800 border border-red-200';
+        } finally {
+          btn.disabled = false;
+          btn.innerText = originalText;
+        }
+      });
     }
   </script>
 </body>
